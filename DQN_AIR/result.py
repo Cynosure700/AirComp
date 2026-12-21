@@ -257,6 +257,9 @@ def print_compare_figure2(last_reward_dict,
 
     def beautify_axes(ax, idx, Data):
 
+        # 横坐标刻度固定显示 3~8
+        ax.set_xticks(range(3, 9))
+
         # 只在最下面显示 xlabel
         if idx >= 0:
             ax.set_xlabel(
