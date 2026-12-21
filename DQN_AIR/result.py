@@ -12,7 +12,7 @@ from matplotlib import rcParams
 from matplotlib.font_manager import FontProperties
 
 zh_font = FontProperties(
-    family='Microsoft YaHei',
+    fname='/System/Library/Fonts/Hiragino Sans GB.ttc',
     size=18
 )
 
@@ -22,7 +22,7 @@ rcParams['font.family'] = 'serif'
 rcParams['font.serif'] = ['Times New Roman']
 
 # 中文
-rcParams['font.sans-serif'] = ['Microsoft YaHei']
+rcParams['font.sans-serif'] = ['Hiragino Sans GB']
 
 
 
